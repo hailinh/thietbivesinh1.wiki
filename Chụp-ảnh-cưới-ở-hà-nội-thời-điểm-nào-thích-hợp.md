@@ -1,4 +1,4 @@
-Mua thu bạn sẽ cảm nhận  được cái nắng vàng tuyệt đẹp và không khí mát mẻ rất ủng hộ các cặp đôi [URL="http://ovywedding.com/"]chụp ảnh cưới đẹp ở Hà Nội[/URL]. thời tiết ấm áp sẽ giúp cho mọi hoạt đông thoải mái nhất cô dâu cũng không bị lạnh vì phải mặc váy cưới ngắn hoặc áo dài.
+Mua thu bạn sẽ cảm nhận  được cái nắng vàng tuyệt đẹp và không khí mát mẻ rất ủng hộ các cặp đôi [chụp ảnh cưới đẹp ở hà nội](http://ovywedding.com). thời tiết ấm áp sẽ giúp cho mọi hoạt đông thoải mái nhất cô dâu cũng không bị lạnh vì phải mặc váy cưới ngắn hoặc áo dài.
  
 [CENTER][IMG]http://media.bizwebmedia.net/Sites/99506/data/banners/04(2).jpg[/IMG][/CENTER]
  
