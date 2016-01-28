@@ -1,0 +1,14 @@
+
+[Gạch ốp lát Đồng Tâm](http://gachdongtam.vn/) đem đến không gian phòng ngủ mơ ước đẹp một cách hoàn hảo để cho người thoải mái nhất
+Ngôi nhà của bạn đang trong giai đoạn hoàn thiện và bạn chưa biết lựa chọn gạch ốp lát Đồng Tâm sao cho vừa đơn giản vừa tạo được phong cách riêng. Ở bài viết này hãy cùng Nội thất Hải tìm hiểu xu hướng sử dụng gạch Đồng Tâm cho phòng ngủ mới nhất hiện nay.
+ 
+Gạch ốp lát Đồng Tâm đem đến không gian phòng ngủ mơ ước
+Xu hướng thiết kế và gu thẩm mỹ hiện nay theo khuynh hướng tối giản hóa chứ không quá cầu kỳ và rườm rà như trước kia. Hiện tại, những ngôi nhà mới xây dựng được sử dụng những gam màu rất nhẹ nhàng, chú trọng đến sự tinh tế ở từng đường nét, mang phong cách hiện đại rõ rệt. Chính vì thế khi bạn lựa chọn gạch lát nền Đồng Tâm, bạn sẽ sở hữu một không gian phòng ngủ mới lạ, đem lại sức sống với sự sinh động, tươi vui. Gạch Đồng Tâm là thương hiệu gạch chất lượng cao hiện được rất nhiều chủ đầu tư cũng như các hộ dân tin tưởng lựa chọn.
+Năm 2016 này, gạch Đồng Tâm có 3 gam màu đang tạo thành xu hướng chủ đạo chính cho phòng ngủ là màu đen, màu trắng và màu be. Ngoài ra, một số gam màu khác của gạch ốp lát Đồng Tâm cũng được ưa chuộng không kém là những gam màu trung tính hoặc gam màu trầm. Đây là những gam màu mà gạch Đồng Tâm được đánh giá cao về tính thẩm mỹ cũng như làm giảm bớt độ đơn điệu cho phòng ngủ.
+ 
+Gạch ốp lát Đồng Tâm đem đến không gian phòng ngủ mơ ước
+ 
+Nếu diện tích phòng ngủ của gia đình bạn đủ rộng thì nên chọn kích thước của gạch lớn như gạch lát nền Đồng Tâm 60x60. Tuy nhiên, kích thước gạch Đồng Tâm 60x60 chỉ phù hợp với những căn phòng có diện tích từ 15m2 trở lên. Tiêu chí đầu tiên khi thiết kế phòng ngủ chính là sự đơn giản. Nếu phòng ngủ của bạn không được vuông vắn lắm thì bạn có thể khắc phục nhược điểm này bằng cách sử dụng gạch Đồng Tâm có hình chữ nhật hoặc [gạch đồng tâm 30x30](http://gachdongtam.vn/san-pham/Granite-Men-Porcelaine-Ceramic-30x30-30x60.html) để tạo cảm giác rộng rãi hơn.
+Bên cạnh đó, việc lựa chọn gạch lát nền, gạch ốp tường cũng còn phụ thuộc vào yếu tố ánh sáng trong phòng ngủ ra sao. Nếu có ánh sáng tự nhiên chiếu sáng phòng ngủ là tốt nhất. Tuy nhiên, nếu không được như vậy thì bạn cũng có thể sử dụng đèn chiếu sáng có màu trắng hoặc màu vàng để phân vùng rõ nét từng không gian. Một lưu ý nữa là bạn không nên sử dụng quá nhiều vật dụng trang trí trong phòng ngủ để đem đến cảm giác rộng rãi và thoáng đãng.
+ 
+275 Khuất Duy Tiến là địa chỉ phân phối chính thức gạch Đồng Tâm lâu năm uy tín tại Hà Nội. Đến với Hải Linh Groups tại 275 Khuất Duy Tiến ngay hôm nay để nhận được sự tư vấn tốt nhất và mua gạch ốp lát Đồng Tâm ưng ý.
